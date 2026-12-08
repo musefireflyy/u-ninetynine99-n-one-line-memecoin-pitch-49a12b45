@@ -2,6 +2,7 @@
 """One-Line Memecoin Pitch — $SNOOZE.
 
 Writes the entry text to /output/entry.txt.
+The pitch is a single sentence; the program writes it verbatim.
 """
 
 import os
